@@ -1,0 +1,32 @@
+# API keys and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+credentials.json
+token.json
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated reports and logs
+reports/
+*.log
+
+# Local datasets
+data/
+inbox/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+# Older script versions
+sales_ai (4).py
+sales_ai 1.py
+
+Start_Dashboard - Copy.bat
